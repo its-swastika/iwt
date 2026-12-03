@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Student Hub</title>
+
+<style>
+body {
+    background-color: beige;
+    font-family: Arial;
+    margin: 0;
+    color: black;
+}
+
+header {
+    background-color: maroon;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+h1::after {
+    content: " | Student Portal";
+    color: wheat;
+    font-size: 18px;
+}
+
+nav {
+    background-color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: maroon;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: chocolate;
+    text-decoration: underline;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 35px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px lightgray;
+    transition: 0.3s;
+}
+
+.card::before {
+    content: "COLLEGE LIFE";
+    color: chocolate;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px gray;
+}
+
+.card h2 {
+    color: maroon;
+}
+
+.card p {
+    color: dimgray;
+    line-height: 1.5;
+}
+
+.card::after {
+    content: "Explore More →";
+    color: chocolate;
+    font-weight: bold;
+}
+
+footer {
+    background-color: maroon;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>College Student Hub</h1>
+<p>Learn • Grow • Achieve</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#academics">Academics</a>
+<a href="#activities">Activities</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container" id="home">
+
+<div class="card" id="academics">
+<h2>Academics</h2>
+<p>Explore courses, learning resources and academic opportunities.</p>
+</div>
+
+<div class="card" id="activities">
+<h2>Campus Life</h2>
+<p>Discover college events, clubs and exciting student activities.</p>
+</div>
+
+<div class="card" id="contact">
+<h2>Student Support</h2>
+<p>Get guidance, support and important college information.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 College Student Hub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

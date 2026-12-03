@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<style>
+body {background-color: lightblue; font-family: Arial;}
+header, footer {background-color: navy; color: white; text-align: center; padding: 10px;}
+nav, main section {background-color: white; padding: 15px; margin: 10px;}
+a {color: blue; margin: 10px;}
+button {background-color: green; color: white; padding: 8px;}
+input {margin: 5px; padding: 6px;}
+a:focus, input:focus, button:focus {outline: 3px solid orange;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>College Student Portal</h1>
+<p>Welcome Students!</p>
+</header>
+
+<nav aria-label="Main Navigation">
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#register">Register</a>
+</nav>
+
+<main>
+<section id="home">
+<h2>Welcome</h2>
+<p>Welcome to our College Portal.</p>
+</section>
+
+<section id="courses">
+<h2>Our Courses</h2>
+<p>BCA | BBA | BA | B.Com</p>
+</section>
+
+<section id="register">
+<h2>Student Registration</h2>
+<form onsubmit="alert('Registration Successful!'); return false;">
+<label for="name">Name:</label>
+<input type="text" id="name" required><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" required><br><br>
+
+<button type="submit">Submit</button>
+</form>
+</section>
+</main>
+
+<footer>
+<p>College Student Portal</p>
+</footer>
+
+</body>
+</html>
